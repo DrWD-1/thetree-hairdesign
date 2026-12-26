@@ -1,0 +1,173 @@
+/** 
+ * SilverStripe Black Candy Theme
+ * http://www.silverstripe.com
+ *
+ * Form Styling
+ */
+
+
+/* FIELDSETS
+---------------------------------------- */
+#Layout fieldset {
+	border: 0;
+	margin: 0 15px 0 15px;
+	width: 408px;/*neu dazu*/
+
+
+	
+}
+
+/* ACTION BUTTONS
+---------------------------------------- */
+input.action {
+	padding: 2px;
+	font-size: 11px ;
+	font-family: Helvetica, Arial, sans-serif;
+	margin:10px 0px 15px 15px;
+	
+}
+input.action:hover,
+input.action:focus {
+	cursor: pointer;
+}
+
+/* FIELD FORMATING
+---------------------------------------- */
+form ul {
+	list-style: none;
+
+	
+
+}
+.middleColumn {
+ 	
+	margin-top: 0px; /*Abstand von Eingabefelder*/
+	width: 300px;
+	margin-left: 0px;
+	float:right;
+	clear: left;
+
+}
+	#Sidebar .middleColumn {
+		
+		margin: 0px;
+		display: inline;
+		
+	}
+	
+	div.tab .field .middleColumn {
+		clear: none !important;
+ 		margin: 0 !important;
+		width: auto;
+		
+	}
+	/*.middleColumn h2 {
+		widht: 100px;
+		float:left;
+		margin:0;
+
+ 		
+		
+	}*/
+	
+	.middleColumn .middleColumn {
+	
+		padding: 0;
+		/*margin: 5px 0;*/
+		margin: 0 0 5px 0; 
+		
+	}
+	
+	.middleColumn .message {
+		margin: 0;
+		
+	}
+	
+/* INPUT BOXS
+---------------------------------------- */
+
+input.text, textarea, select {
+	
+	color: #000;
+	font-size: 11px;
+	width: 300px;
+	margin-left: 98px;
+	margin: 0; 
+	
+	
+}
+
+textarea {
+	font-family: Helvetica, Arial, sans-serif;
+	font-size: 11px;
+}
+input:focus span, textarea:focus span {
+	border: 3px solid #000;
+}
+
+/* SELECT DROPDOWN
+---------------------------------------- */
+
+select {
+	width: auto;
+	width:40px;
+	float:right;
+	margin-right:0px; /*neu*/
+	margin-top:-25px;
+	
+	
+}
+
+/* LABELS
+---------------------------------------- */
+.typography label {
+ 
+	
+	margin: 0;
+	color: #6f6f70;
+	font-size: 11px;
+	letter-spacing: 1px;
+
+
+	
+	
+	
+}
+
+label.right {
+
+	width: 380px;
+	margin: 0;
+	line-height:25px;
+	font-weight:bold;
+	
+}
+
+label.left {
+	
+	font-weight:500;
+	line-height:25px;
+	
+	
+
+	
+}
+
+/* CHECKBOXES
+---------------------------------------- */
+ul.optionset {
+	margin: 0;
+	overflow: hidden;
+	
+}
+	ul.optionset li {
+		margin: 6px 0;
+		clear: both;
+	}
+		ul.optionset li input {
+		
+			margin: 0 6px;
+		}
+		ul.optionset li label {
+			margin: 0;
+		}
